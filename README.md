@@ -2,6 +2,9 @@
 this is the home to my web-based kernel!
 my home made project, not for school or anything, just a project.
 
+## preview images of operating system
+![poopy diaper i am a poopy diaper diaper operating system](markdown/images/preview01.png)
+
 (licensed under GNU GPLv3 btw.)
 
 # Requirements!
