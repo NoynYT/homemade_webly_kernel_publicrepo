@@ -6,6 +6,7 @@ my home made project, not for school or anything, just a project.
 
 # Requirements!
 nasm    (x86_64) -> 3.02rc7  (windows -> https://www.nasm.us/pub/nasm/releasebuilds/3.02rc7/win64/nasm-3.02rc7-installer-x64.exe)
+
 gcc     (x86_64) -> 6.3.0-1  (use mingw or wsl)
 
 ## optional
