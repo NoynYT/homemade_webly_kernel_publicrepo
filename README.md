@@ -10,3 +10,6 @@ gcc     (x86_64) -> 6.3.0-1  (use mingw or wsl)
 
 ## optional
 vmware workstation pro (x86_64) - my preferred hypervisor! if you want to use another like vbox or qemu its fine! just ensure its BIOS/MBR BOOT
+
+# latest release/download/install/i dont know man what do you want me to put here
+[download image file (data.img, 17kB)](https://github.com/NoynYT/homemade_webly_kernel_publicrepo/releases/tag/deep-early-stages-v0.0.1)
